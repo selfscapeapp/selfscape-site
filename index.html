@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selfscape - AI Journal</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0A0A0A;
+      color: #F5F0EB;
+      font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    main {
+      max-width: 560px;
+      width: 100%;
+      padding: 80px 24px 60px;
+      text-align: center;
+    }
+    h1 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: 48px;
+      font-weight: 400;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .tagline {
+      color: #D4A574;
+      font-size: 18px;
+      margin-bottom: 40px;
+    }
+    .description {
+      color: #A09A93;
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 48px;
+    }
+    .app-store-btn {
+      display: inline-block;
+      background: #F5F0EB;
+      color: #0A0A0A;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 64px;
+      transition: opacity 0.2s;
+    }
+    .app-store-btn:hover { opacity: 0.85; }
+    .features {
+      text-align: left;
+      margin-bottom: 64px;
+    }
+    .feature {
+      padding: 16px 0;
+      border-bottom: 1px solid #1A1A1A;
+    }
+    .feature:first-child { border-top: 1px solid #1A1A1A; }
+    .feature-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .feature-desc {
+      color: #A09A93;
+      font-size: 14px;
+    }
+    footer {
+      border-top: 1px solid #1A1A1A;
+      padding-top: 24px;
+      margin-top: auto;
+      width: 100%;
+      max-width: 560px;
+      padding: 24px 24px 40px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+    }
+    footer a {
+      color: #6E665D;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    footer a:hover { color: #D4A574; }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <h1>Selfscape</h1>
+    <p class="tagline">See yourself clearly.</p>
+    <p class="description">
+      A journaling app that helps you understand yourself on a deeper level.
+      Write or speak your thoughts, track your moods, and let AI uncover
+      the emotional patterns you can't see on your own.
+    </p>
+    <a href="#" class="app-store-btn">Download on the App Store</a>
+    <div class="features">
+      <div class="feature">
+        <div class="feature-title">Voice &amp; text journaling</div>
+        <div class="feature-desc">Speak or type your thoughts, whatever feels right in the moment.</div>
+      </div>
+      <div class="feature">
+        <div class="feature-title">Mood tracking</div>
+        <div class="feature-desc">Log how you feel each day and watch your emotional landscape take shape.</div>
+      </div>
+      <div class="feature">
+        <div class="feature-title">AI insights</div>
+        <div class="feature-desc">Discover recurring themes, emotional shifts, and patterns across your entries.</div>
+      </div>
+      <div class="feature">
+        <div class="feature-title">Private by design</div>
+        <div class="feature-desc">Your journal entries stay on your device. No ads, no tracking.</div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="mailto:support@selfscape.app">Contact</a>
+  </footer>
+</body>
+</html>
